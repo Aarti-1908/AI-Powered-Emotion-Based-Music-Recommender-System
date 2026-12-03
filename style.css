@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #171a35, #35245b 55%, #724b83);
+  color: #fff; padding: 36px 16px;
+}
+.container { max-width: 760px; margin: auto; }
+header { text-align: center; margin: 12px 0 28px; }
+.logo {
+  width: 58px; height: 58px; border-radius: 18px; margin: 0 auto 16px;
+  display: grid; place-items: center; background: #f4c95d; color: #25203e;
+  font-size: 32px; box-shadow: 0 8px 25px #0004;
+}
+.eyebrow { letter-spacing: 3px; font-size: 11px; color: #f4c95d; font-weight: bold; }
+h1 { font-size: clamp(28px, 5vw, 42px); margin: 10px 0; }
+.subtitle { color: #ded8ed; line-height: 1.5; }
+.panel, .result {
+  background: #ffffff; color: #25233a; border-radius: 20px; padding: 24px;
+  box-shadow: 0 18px 45px #0003; margin-bottom: 22px;
+}
+label { display: block; font-weight: bold; margin-bottom: 10px; }
+textarea {
+  width: 100%; min-height: 120px; resize: vertical; padding: 14px;
+  border: 1px solid #d9d4e5; border-radius: 12px; font: inherit; outline-color: #7654a6;
+}
+.actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+button {
+  border: 0; border-radius: 10px; padding: 13px 20px; cursor: pointer;
+  font-weight: bold; background: #6846a0; color: white;
+}
+button:hover { filter: brightness(1.1); }
+button:disabled { opacity: .6; cursor: wait; }
+button.secondary { background: #eee9f6; color: #4e3679; }
+.hint { color: #777; font-size: 12px; }
+.hidden { display: none; }
+.mood-card { background: #f5f0fc; padding: 18px; border-radius: 14px; }
+.mood-card h2 { text-transform: capitalize; margin: 4px 0; color: #6846a0; }
+h3 { margin: 22px 0 12px; }
+.songs { display: grid; gap: 10px; }
+.song { border: 1px solid #e7e2ef; padding: 13px 15px; border-radius: 12px; }
+.song strong { display: block; margin-bottom: 4px; }
+.song span { color: #777; font-size: 13px; }
+footer { text-align: center; color: #ded8ed; font-size: 12px; line-height: 1.5; }
+@media (max-width: 480px) { .panel, .result { padding: 18px; } button { flex: 1; } }
